@@ -75,7 +75,7 @@ Summing time for each pass produces the following results:
 +---------------------------------+-----------+-----------+
 ```
 
-Stackify is roughly eleven times slower. It represents about 86% of total codegen time.
+With `debug=2`, Stackify is roughly eleven times slower. It represents about 86% of total codegen time.
 
 ## It scales with the number of debug records, not with the amount of code
 
