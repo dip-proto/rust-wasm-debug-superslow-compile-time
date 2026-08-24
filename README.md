@@ -51,6 +51,8 @@ Until a compiler containing the fix is available, `debug = 1` is a usable workar
 
 ## Where the time goes
 
+Check on your own machine with:
+
 ```sh
 RUSTFLAGS='-Cllvm-args=--debug-pass=Executions' \
   cargo build --release --target=wasm32-unknown-unknown
